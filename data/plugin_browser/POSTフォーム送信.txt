@@ -18,7 +18,7 @@ URLへOBJをPOSTフォーム送信
 
 ▲参考
 
-- [[逐次実行:https://nadesi.com/doc3/go.php?7607]] --- 文法の紹介
+- [[文法/逐次実行]] --- 文法の紹介
 - [[plugin_browser/HTTP取得]] --- GETメソッド
 - [[plugin_browser/POST送信]] --- POSTメソッド(逐次実行)
 - [[plugin_browser/POST送信時]] --- コールバック方式でPOST
